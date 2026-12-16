@@ -1,0 +1,1 @@
+# sunday-mail privacy policy
